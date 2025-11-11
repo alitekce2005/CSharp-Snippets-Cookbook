@@ -1,0 +1,7 @@
+C:\Users\altek\source\repos\deneme odası 1\deneme odası 1\bin\Debug\deneme odası 1.exe.config
+C:\Users\altek\source\repos\deneme odası 1\deneme odası 1\bin\Debug\deneme odası 1.exe
+C:\Users\altek\source\repos\deneme odası 1\deneme odası 1\bin\Debug\deneme odası 1.pdb
+C:\Users\altek\source\repos\deneme odası 1\deneme odası 1\obj\Debug\deneme odası 1.csproj.AssemblyReference.cache
+C:\Users\altek\source\repos\deneme odası 1\deneme odası 1\obj\Debug\deneme odası 1.csproj.CoreCompileInputs.cache
+C:\Users\altek\source\repos\deneme odası 1\deneme odası 1\obj\Debug\deneme odası 1.exe
+C:\Users\altek\source\repos\deneme odası 1\deneme odası 1\obj\Debug\deneme odası 1.pdb
